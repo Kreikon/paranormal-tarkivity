@@ -104,3 +104,7 @@ Look for lines with `Paranormal` in `BepInEx\LogOutput.log` and include them whe
 The code is released under [CC0 1.0](LICENSE). This doesn't cover the sounds, which belong to their owners.
 
 This is an unofficial fan project. It isn't connected to Battlestate Games or Monolith Games.
+
+## AI Disclosure
+
+AI has been extensively used in the codebase, nothing is generated on launch.

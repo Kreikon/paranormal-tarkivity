@@ -8,7 +8,7 @@ Everything is for show. The mod doesn't hurt you, lock doors, block extracts, or
 
 ## Content warning
 
-- Blood, dead bodies, jump scares and sudden loud sounds.
+- Blood, jump scares, and sudden loud sounds (when jumpscare is turned one).
 - Flickering and flashing lights.
 - In the event **Own hands**, your character slowly lifts their own gun towards their head. It never fires.
 

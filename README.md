@@ -103,4 +103,4 @@ Look for lines with `Paranormal` in `BepInEx\LogOutput.log` and include them whe
 
 The code is released under [CC0 1.0](LICENSE). This doesn't cover the sounds, which belong to their owners.
 
-This is an unofficial fan project. It isn't connected to Battlestate Games or the makers of F.E.A.R.
+This is an unofficial fan project. It isn't connected to Battlestate Games or Monolith Games.

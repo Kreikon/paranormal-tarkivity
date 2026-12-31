@@ -1,9 +1,9 @@
 #!/bin/bash
 # Builds Paranormal.dll and installs it with its sounds. Run it in Git Bash.
-#   ./build.sh          build and install
-#   ./build.sh sounds   also regenerate the old synthesized sounds, into Tools/GeneratedSounds only
-# The sounds in use come from the F.E.A.R. packs, cut by Tools/fear-sounds.sh.
+#   ./build.sh          build and install into the SPT folder two levels up
+#   ./build.sh sounds   the same, and make a few plain synthesized sounds in Tools/GeneratedSounds
 #   ./build.sh check    only compile, install nothing
+# Sounds are taken from the Sounds folder, if there is one. Most of those in the released mod were cut by Tools/fear-sounds.sh.
 # If the game is running it keeps the old version until it is restarted.
 set -e
 root="$(cd "$(dirname "$0")" && pwd -W)"
@@ -43,5 +43,9 @@ if [ "$1" = check ]; then echo "Compiled, not installed."; exit; fi
 # Windows lets a DLL in use be moved, but not overwritten.
 if [ -f "$out/Paranormal.dll" ]; then mv -f "$out/Paranormal.dll" "$root/obj/Paranormal.previous.$(date +%s).dll"; fi
 cp "$root/obj/Paranormal.dll" "$out/"
-cp "$root"/Sounds/*.wav "$out/Sounds/"
+if ls "$root"/Sounds/*.wav > /dev/null 2>&1; then
+  cp "$root"/Sounds/*.wav "$out/Sounds/"
+else
+  echo "No Sounds folder here, so only the DLL was installed. Without sounds the mod is silent."
+fi
 echo "Installed to $out"

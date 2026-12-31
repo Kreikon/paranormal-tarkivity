@@ -1,0 +1,8 @@
+# Build output
+obj/
+Releases/
+__pycache__/
+
+# Sounds that are not ours to share
+Sounds/
+Tools/GeneratedSounds/
